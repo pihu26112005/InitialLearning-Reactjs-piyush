@@ -1,0 +1,17 @@
+npx create-react-app ./
+then Routing using BrowserRouter, Routes, Route (2nd option)
+then Navbar bnaya, Searchbar bnaay 
+then feed bnaya 
+
+
+react app me server khud ka ho --> toh seperate "BACKEND" folder bnaan pdega then apne react FRONTEND se uspe call marni hogi 
+             agar server 3rd party ho, matlab hme sirf api calls krni ho (in this), then a seperate "utils" or "api" folder
+
+
+deploy on netifly --> vercel of react 
+s1] create  public --> _redirects 
+    write : /* /index.html 200
+
+s2] npm run build 
+
+s3] drag and drop build folder directly 
